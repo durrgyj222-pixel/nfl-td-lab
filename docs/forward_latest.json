@@ -1,7 +1,7 @@
 {
-  "archived_games": 99,
-  "archived_player_rows_in_graded_games": 3092,
-  "brier_on_graded_rows": 0.13959,
+  "archived_games": 113,
+  "archived_player_rows_in_graded_games": 3124,
+  "brier_on_graded_rows": 0.13945,
   "games": [
     {
       "archived_players": 43,
@@ -129,6 +129,16 @@
       "forecast_generated_at_utc": "2026-11-24T03:25:04Z",
       "game": "CHI @ DET",
       "graded_players": 23,
+      "scorers": 5,
+      "season": 2026,
+      "week": 12
+    },
+    {
+      "archived_players": 32,
+      "brier_scored_rows": 0.12689,
+      "forecast_generated_at_utc": "2026-11-29T20:27:23Z",
+      "game": "CAR @ TB",
+      "graded_players": 22,
       "scorers": 5,
       "season": 2026,
       "week": 12
@@ -792,24 +802,14 @@
       "scorers": 2,
       "season": 2026,
       "week": 7
-    },
-    {
-      "archived_players": 31,
-      "brier_scored_rows": 0.0585,
-      "forecast_generated_at_utc": "2026-10-25T16:11:15Z",
-      "game": "IND @ MIN",
-      "graded_players": 22,
-      "scorers": 2,
-      "season": 2026,
-      "week": 7
     }
   ],
-  "generated_at_utc": "2026-12-01T04:10:43Z",
-  "graded_games": 98,
-  "graded_player_rows": 2024,
+  "generated_at_utc": "2026-12-01T07:46:31Z",
+  "graded_games": 99,
+  "graded_player_rows": 2046,
   "important_limitation": "Graded subset requires same-week stat row and excludes flagged OUT players. This is NOT a complete active-roster evaluation; missing rows do NOT equal zero touchdowns.",
   "model": "phase7",
   "schema_version": 1,
-  "scoring_rate_on_graded_rows": 0.19269,
-  "ungraded_player_rows": 1068
+  "scoring_rate_on_graded_rows": 0.19306,
+  "ungraded_player_rows": 1078
 }
