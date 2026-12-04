@@ -1,8 +1,18 @@
 {
   "archived_games": 113,
-  "archived_player_rows_in_graded_games": 3124,
-  "brier_on_graded_rows": 0.13945,
+  "archived_player_rows_in_graded_games": 3160,
+  "brier_on_graded_rows": 0.13877,
   "games": [
+    {
+      "archived_players": 36,
+      "brier_scored_rows": 0.07567,
+      "forecast_generated_at_utc": "2026-12-01T07:46:08Z",
+      "game": "KC @ LA",
+      "graded_players": 22,
+      "scorers": 1,
+      "season": 2026,
+      "week": 13
+    },
     {
       "archived_players": 43,
       "brier_scored_rows": 0.09199,
@@ -792,24 +802,14 @@
       "scorers": 6,
       "season": 2026,
       "week": 7
-    },
-    {
-      "archived_players": 29,
-      "brier_scored_rows": 0.07061,
-      "forecast_generated_at_utc": "2026-10-25T16:11:15Z",
-      "game": "KC @ SEA",
-      "graded_players": 22,
-      "scorers": 2,
-      "season": 2026,
-      "week": 7
     }
   ],
-  "generated_at_utc": "2026-12-01T07:46:31Z",
-  "graded_games": 99,
-  "graded_player_rows": 2046,
+  "generated_at_utc": "2026-12-04T07:51:26Z",
+  "graded_games": 100,
+  "graded_player_rows": 2068,
   "important_limitation": "Graded subset requires same-week stat row and excludes flagged OUT players. This is NOT a complete active-roster evaluation; missing rows do NOT equal zero touchdowns.",
   "model": "phase7",
   "schema_version": 1,
-  "scoring_rate_on_graded_rows": 0.19306,
-  "ungraded_player_rows": 1078
+  "scoring_rate_on_graded_rows": 0.19149,
+  "ungraded_player_rows": 1092
 }
