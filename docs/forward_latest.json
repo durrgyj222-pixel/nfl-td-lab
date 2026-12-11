@@ -1,8 +1,18 @@
 {
   "archived_games": 128,
-  "archived_player_rows_in_graded_games": 3613,
-  "brier_on_graded_rows": 0.13912,
+  "archived_player_rows_in_graded_games": 3647,
+  "brier_on_graded_rows": 0.13857,
   "games": [
+    {
+      "archived_players": 34,
+      "brier_scored_rows": 0.07095,
+      "forecast_generated_at_utc": "2026-12-08T05:42:09Z",
+      "game": "MIN @ NE",
+      "graded_players": 19,
+      "scorers": 1,
+      "season": 2026,
+      "week": 14
+    },
     {
       "archived_players": 37,
       "brier_scored_rows": 0.19089,
@@ -792,24 +802,14 @@
       "scorers": 6,
       "season": 2026,
       "week": 8
-    },
-    {
-      "archived_players": 29,
-      "brier_scored_rows": 0.17044,
-      "forecast_generated_at_utc": "2026-11-01T17:55:22Z",
-      "game": "IND @ JAX",
-      "graded_players": 23,
-      "scorers": 5,
-      "season": 2026,
-      "week": 8
     }
   ],
-  "generated_at_utc": "2026-12-08T08:29:17Z",
-  "graded_games": 113,
-  "graded_player_rows": 2349,
+  "generated_at_utc": "2026-12-11T12:14:04Z",
+  "graded_games": 114,
+  "graded_player_rows": 2368,
   "important_limitation": "Graded subset requires same-week stat row and excludes flagged OUT players. This is NOT a complete active-roster evaluation; missing rows do NOT equal zero touchdowns.",
   "model": "phase7",
   "schema_version": 1,
-  "scoring_rate_on_graded_rows": 0.192,
-  "ungraded_player_rows": 1264
+  "scoring_rate_on_graded_rows": 0.19088,
+  "ungraded_player_rows": 1279
 }
