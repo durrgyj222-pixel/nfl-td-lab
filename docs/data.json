@@ -1,6 +1,6 @@
 {
   "app_data_version": 1,
-  "generated_at_utc": "2026-12-11T05:49:06+00:00",
+  "generated_at_utc": "2026-12-13T04:20:25+00:00",
   "note": "Experimental P7 probabilities unchanged; non-excluded does not mean officially active.",
   "games": [
     {
@@ -10,12 +10,12 @@
       "weather": {
         "stadium": "M&T Bank Stadium",
         "roof": "OUTDOORS",
-        "temperature_f": "54.0",
-        "wind_mph_max": "9.2",
-        "gust_mph_max": "19.9",
-        "precip_probability_pct_max": "0.0",
+        "temperature_f": "54.1",
+        "wind_mph_max": "8.8",
+        "gust_mph_max": "15.0",
+        "precip_probability_pct_max": "2.0",
         "weather_flags": "NO MAJOR WEATHER FLAGS",
-        "forecast_retrieved_at_utc": "2026-12-11T05:49:04+00:00"
+        "forecast_retrieved_at_utc": "2026-12-13T04:20:24+00:00"
       },
       "favorites": [
         {
@@ -28,8 +28,8 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "",
-          "status_source": "NO MATCHING WEEKLY INJURY ENTRY",
+          "practice_status": "Full Participation in Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "4",
           "inside5_carries_last4": "8"
         },
@@ -106,8 +106,8 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "",
-          "status_source": "NO MATCHING WEEKLY INJURY ENTRY",
+          "practice_status": "Full Participation in Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "4",
           "inside5_carries_last4": "8"
         },
@@ -223,10 +223,10 @@
           "position": "WR",
           "td_probability": 0.16363911330538497,
           "td_probability_pct": 16.4,
-          "status": "UNKNOWN / NOT VERIFIED",
-          "reported_game_status": "UNKNOWN",
-          "injury": "",
-          "practice_status": "Did Not Participate In Practice",
+          "status": "UNCERTAIN: QUESTIONABLE",
+          "reported_game_status": "QUESTIONABLE",
+          "injury": "Shoulder",
+          "practice_status": "Full Participation in Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "2",
           "inside5_carries_last4": "0"
@@ -253,9 +253,9 @@
           "position": "WR",
           "td_probability": 0.15481872711635677,
           "td_probability_pct": 15.5,
-          "status": "UNKNOWN / NOT VERIFIED",
-          "reported_game_status": "UNKNOWN",
-          "injury": "",
+          "status": "UNCERTAIN: DOUBTFUL",
+          "reported_game_status": "DOUBTFUL",
+          "injury": "Illness",
           "practice_status": "Did Not Participate In Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "1",
@@ -585,12 +585,12 @@
       "weather": {
         "stadium": "Bank of America Stadium",
         "roof": "OUTDOORS",
-        "temperature_f": "56.8",
-        "wind_mph_max": "5.3",
-        "gust_mph_max": "16.6",
-        "precip_probability_pct_max": "67.0",
+        "temperature_f": "53.3",
+        "wind_mph_max": "4.4",
+        "gust_mph_max": "8.9",
+        "precip_probability_pct_max": "17.0",
         "weather_flags": "NO MAJOR WEATHER FLAGS",
-        "forecast_retrieved_at_utc": "2026-12-11T05:49:04+00:00"
+        "forecast_retrieved_at_utc": "2026-12-13T04:20:24+00:00"
       },
       "favorites": [
         {
@@ -603,7 +603,7 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "Did Not Participate In Practice",
+          "practice_status": "Full Participation in Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "2",
           "inside5_carries_last4": "13"
@@ -669,7 +669,53 @@
           "inside5_carries_last4": "0"
         }
       ],
-      "excluded": [],
+      "excluded": [
+        {
+          "name": "Tyler Shough",
+          "team": "NO",
+          "opponent": "CAR",
+          "position": "QB",
+          "td_probability": 0.10183724726505192,
+          "td_probability_pct": 10.2,
+          "status": "EXCLUDED: REPORTED OUT",
+          "reported_game_status": "OUT",
+          "injury": "Shoulder",
+          "practice_status": "Did Not Participate In Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
+          "red_zone_targets_last4": "0",
+          "inside5_carries_last4": "0"
+        },
+        {
+          "name": "CJ Donaldson",
+          "team": "NO",
+          "opponent": "CAR",
+          "position": "RB",
+          "td_probability": 0.04672791291888277,
+          "td_probability_pct": 4.7,
+          "status": "EXCLUDED: REPORTED OUT",
+          "reported_game_status": "OUT",
+          "injury": "Knee",
+          "practice_status": "Did Not Participate In Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
+          "red_zone_targets_last4": "0",
+          "inside5_carries_last4": "0"
+        },
+        {
+          "name": "Barion Brown",
+          "team": "NO",
+          "opponent": "CAR",
+          "position": "WR",
+          "td_probability": 0.03643649668497482,
+          "td_probability_pct": 3.6,
+          "status": "EXCLUDED: REPORTED OUT",
+          "reported_game_status": "OUT",
+          "injury": "Knee",
+          "practice_status": "Did Not Participate In Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
+          "red_zone_targets_last4": "0",
+          "inside5_carries_last4": "0"
+        }
+      ],
       "all_players": [
         {
           "name": "Chuba Hubbard",
@@ -681,7 +727,7 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "Did Not Participate In Practice",
+          "practice_status": "Full Participation in Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "2",
           "inside5_carries_last4": "13"
@@ -768,9 +814,9 @@
           "position": "TE",
           "td_probability": 0.22682788052339709,
           "td_probability_pct": 22.7,
-          "status": "UNKNOWN / NOT VERIFIED",
-          "reported_game_status": "UNKNOWN",
-          "injury": "",
+          "status": "UNCERTAIN: QUESTIONABLE",
+          "reported_game_status": "QUESTIONABLE",
+          "injury": "Knee",
           "practice_status": "Did Not Participate In Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "3",
@@ -786,7 +832,7 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "Did Not Participate In Practice",
+          "practice_status": "Full Participation in Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "3",
           "inside5_carries_last4": "1"
@@ -918,9 +964,9 @@
           "position": "QB",
           "td_probability": 0.10183724726505192,
           "td_probability_pct": 10.2,
-          "status": "UNKNOWN / NOT VERIFIED",
-          "reported_game_status": "UNKNOWN",
-          "injury": "",
+          "status": "EXCLUDED: REPORTED OUT",
+          "reported_game_status": "OUT",
+          "injury": "Shoulder",
           "practice_status": "Did Not Participate In Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "0",
@@ -993,9 +1039,9 @@
           "position": "RB",
           "td_probability": 0.04672791291888277,
           "td_probability_pct": 4.7,
-          "status": "UNKNOWN / NOT VERIFIED",
-          "reported_game_status": "UNKNOWN",
-          "injury": "",
+          "status": "EXCLUDED: REPORTED OUT",
+          "reported_game_status": "OUT",
+          "injury": "Knee",
           "practice_status": "Did Not Participate In Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "0",
@@ -1008,9 +1054,9 @@
           "position": "WR",
           "td_probability": 0.03643649668497482,
           "td_probability_pct": 3.6,
-          "status": "UNKNOWN / NOT VERIFIED",
-          "reported_game_status": "UNKNOWN",
-          "injury": "",
+          "status": "EXCLUDED: REPORTED OUT",
+          "reported_game_status": "OUT",
+          "injury": "Knee",
           "practice_status": "Did Not Participate In Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "0",
@@ -1190,12 +1236,12 @@
       "weather": {
         "stadium": "Huntington Bank Field",
         "roof": "OUTDOORS",
-        "temperature_f": "46.0",
-        "wind_mph_max": "12.3",
-        "gust_mph_max": "25.1",
-        "precip_probability_pct_max": "80.0",
+        "temperature_f": "47.0",
+        "wind_mph_max": "8.6",
+        "gust_mph_max": "18.8",
+        "precip_probability_pct_max": "46.0",
         "weather_flags": "NO MAJOR WEATHER FLAGS",
-        "forecast_retrieved_at_utc": "2026-12-11T05:49:04+00:00"
+        "forecast_retrieved_at_utc": "2026-12-13T04:20:24+00:00"
       },
       "favorites": [
         {
@@ -1212,21 +1258,6 @@
           "status_source": "NO MATCHING WEEKLY INJURY ENTRY",
           "red_zone_targets_last4": "3",
           "inside5_carries_last4": "5"
-        },
-        {
-          "name": "Quinshon Judkins",
-          "team": "CLE",
-          "opponent": "ATL",
-          "position": "RB",
-          "td_probability": 0.34286174282661014,
-          "td_probability_pct": 34.3,
-          "status": "UNKNOWN / NOT VERIFIED",
-          "reported_game_status": "UNKNOWN",
-          "injury": "",
-          "practice_status": "Did Not Participate In Practice",
-          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
-          "red_zone_targets_last4": "1",
-          "inside5_carries_last4": "3"
         },
         {
           "name": "Drake London",
@@ -1253,7 +1284,7 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "Did Not Participate In Practice",
+          "practice_status": "Full Participation in Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "1",
           "inside5_carries_last4": "0"
@@ -1268,13 +1299,59 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "Limited Participation in Practice",
+          "practice_status": "Full Participation in Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "1",
           "inside5_carries_last4": "0"
+        },
+        {
+          "name": "Kyle Pitts",
+          "team": "ATL",
+          "opponent": "CLE",
+          "position": "TE",
+          "td_probability": 0.21120737366390246,
+          "td_probability_pct": 21.1,
+          "status": "UNCERTAIN: QUESTIONABLE",
+          "reported_game_status": "QUESTIONABLE",
+          "injury": "Foot",
+          "practice_status": "Limited Participation in Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
+          "red_zone_targets_last4": "2",
+          "inside5_carries_last4": "0"
         }
       ],
-      "excluded": [],
+      "excluded": [
+        {
+          "name": "Quinshon Judkins",
+          "team": "CLE",
+          "opponent": "ATL",
+          "position": "RB",
+          "td_probability": 0.34286174282661014,
+          "td_probability_pct": 34.3,
+          "status": "EXCLUDED: REPORTED OUT",
+          "reported_game_status": "OUT",
+          "injury": "Concussion",
+          "practice_status": "Did Not Participate In Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
+          "red_zone_targets_last4": "1",
+          "inside5_carries_last4": "3"
+        },
+        {
+          "name": "Beaux Collins",
+          "team": "ATL",
+          "opponent": "CLE",
+          "position": "WR",
+          "td_probability": 0.04146185741498828,
+          "td_probability_pct": 4.1,
+          "status": "EXCLUDED: REPORTED OUT",
+          "reported_game_status": "OUT",
+          "injury": "Concussion",
+          "practice_status": "Did Not Participate In Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
+          "red_zone_targets_last4": "2",
+          "inside5_carries_last4": "0"
+        }
+      ],
       "all_players": [
         {
           "name": "Bijan Robinson",
@@ -1298,9 +1375,9 @@
           "position": "RB",
           "td_probability": 0.34286174282661014,
           "td_probability_pct": 34.3,
-          "status": "UNKNOWN / NOT VERIFIED",
-          "reported_game_status": "UNKNOWN",
-          "injury": "",
+          "status": "EXCLUDED: REPORTED OUT",
+          "reported_game_status": "OUT",
+          "injury": "Concussion",
           "practice_status": "Did Not Participate In Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "1",
@@ -1331,7 +1408,7 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "Did Not Participate In Practice",
+          "practice_status": "Full Participation in Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "1",
           "inside5_carries_last4": "0"
@@ -1346,7 +1423,7 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "Limited Participation in Practice",
+          "practice_status": "Full Participation in Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "1",
           "inside5_carries_last4": "0"
@@ -1358,9 +1435,9 @@
           "position": "TE",
           "td_probability": 0.21120737366390246,
           "td_probability_pct": 21.1,
-          "status": "UNKNOWN / NOT VERIFIED",
-          "reported_game_status": "UNKNOWN",
-          "injury": "",
+          "status": "UNCERTAIN: QUESTIONABLE",
+          "reported_game_status": "QUESTIONABLE",
+          "injury": "Foot",
           "practice_status": "Limited Participation in Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "2",
@@ -1376,7 +1453,7 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "Limited Participation in Practice",
+          "practice_status": "Full Participation in Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "4",
           "inside5_carries_last4": "0"
@@ -1406,7 +1483,7 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "Limited Participation in Practice",
+          "practice_status": "Full Participation in Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "3",
           "inside5_carries_last4": "0"
@@ -1466,7 +1543,7 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "Limited Participation in Practice",
+          "practice_status": "Full Participation in Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "2",
           "inside5_carries_last4": "0"
@@ -1511,7 +1588,7 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "Limited Participation in Practice",
+          "practice_status": "Full Participation in Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "1",
           "inside5_carries_last4": "0"
@@ -1613,9 +1690,9 @@
           "position": "WR",
           "td_probability": 0.04146185741498828,
           "td_probability_pct": 4.1,
-          "status": "UNKNOWN / NOT VERIFIED",
-          "reported_game_status": "UNKNOWN",
-          "injury": "",
+          "status": "EXCLUDED: REPORTED OUT",
+          "reported_game_status": "OUT",
+          "injury": "Concussion",
           "practice_status": "Did Not Participate In Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "2",
@@ -1691,7 +1768,7 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "Limited Participation in Practice",
+          "practice_status": "Full Participation in Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "0",
           "inside5_carries_last4": "0"
@@ -1751,8 +1828,8 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "",
-          "status_source": "NO MATCHING WEEKLY INJURY ENTRY",
+          "practice_status": "Limited Participation in Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "0",
           "inside5_carries_last4": "0"
         },
@@ -1815,7 +1892,7 @@
         "gust_mph_max": "",
         "precip_probability_pct_max": "",
         "weather_flags": "INDOOR",
-        "forecast_retrieved_at_utc": "2026-12-11T05:49:04+00:00"
+        "forecast_retrieved_at_utc": "2026-12-13T04:20:24+00:00"
       },
       "favorites": [
         {
@@ -1825,10 +1902,10 @@
           "position": "RB",
           "td_probability": 0.6440956979269169,
           "td_probability_pct": 64.4,
-          "status": "UNKNOWN / NOT VERIFIED",
-          "reported_game_status": "UNKNOWN",
-          "injury": "",
-          "practice_status": "Did Not Participate In Practice",
+          "status": "UNCERTAIN: QUESTIONABLE",
+          "reported_game_status": "QUESTIONABLE",
+          "injury": "Ankle",
+          "practice_status": "Limited Participation in Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "1",
           "inside5_carries_last4": "8"
@@ -1843,8 +1920,8 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "",
-          "status_source": "NO MATCHING WEEKLY INJURY ENTRY",
+          "practice_status": "Full Participation in Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "1",
           "inside5_carries_last4": "2"
         },
@@ -1903,10 +1980,10 @@
           "position": "RB",
           "td_probability": 0.6440956979269169,
           "td_probability_pct": 64.4,
-          "status": "UNKNOWN / NOT VERIFIED",
-          "reported_game_status": "UNKNOWN",
-          "injury": "",
-          "practice_status": "Did Not Participate In Practice",
+          "status": "UNCERTAIN: QUESTIONABLE",
+          "reported_game_status": "QUESTIONABLE",
+          "injury": "Ankle",
+          "practice_status": "Limited Participation in Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "1",
           "inside5_carries_last4": "8"
@@ -1921,8 +1998,8 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "",
-          "status_source": "NO MATCHING WEEKLY INJURY ENTRY",
+          "practice_status": "Full Participation in Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "1",
           "inside5_carries_last4": "2"
         },
@@ -2340,12 +2417,12 @@
       "weather": {
         "stadium": "Hard Rock Stadium",
         "roof": "COVERED/OPEN-SIDED",
-        "temperature_f": "80.5",
-        "wind_mph_max": "20.1",
+        "temperature_f": "80.3",
+        "wind_mph_max": "15.7",
         "gust_mph_max": "25.7",
-        "precip_probability_pct_max": "48.0",
+        "precip_probability_pct_max": "19.0",
         "weather_flags": "PARTIALLY SHELTERED VENUE",
-        "forecast_retrieved_at_utc": "2026-12-11T05:49:04+00:00"
+        "forecast_retrieved_at_utc": "2026-12-13T04:20:24+00:00"
       },
       "favorites": [
         {
@@ -2355,9 +2432,9 @@
           "position": "RB",
           "td_probability": 0.4918682239336076,
           "td_probability_pct": 49.2,
-          "status": "UNKNOWN / NOT VERIFIED",
-          "reported_game_status": "UNKNOWN",
-          "injury": "",
+          "status": "UNCERTAIN: QUESTIONABLE",
+          "reported_game_status": "QUESTIONABLE",
+          "injury": "Knee",
           "practice_status": "Limited Participation in Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "2",
@@ -2370,9 +2447,9 @@
           "position": "RB",
           "td_probability": 0.33131802140472333,
           "td_probability_pct": 33.1,
-          "status": "UNKNOWN / NOT VERIFIED",
-          "reported_game_status": "UNKNOWN",
-          "injury": "",
+          "status": "UNCERTAIN: DOUBTFUL",
+          "reported_game_status": "DOUBTFUL",
+          "injury": "Ankle",
           "practice_status": "Did Not Participate In Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "1",
@@ -2424,7 +2501,23 @@
           "inside5_carries_last4": "0"
         }
       ],
-      "excluded": [],
+      "excluded": [
+        {
+          "name": "Colston Loveland",
+          "team": "CHI",
+          "opponent": "MIA",
+          "position": "TE",
+          "td_probability": 0.1539548587128654,
+          "td_probability_pct": 15.4,
+          "status": "EXCLUDED: REPORTED OUT",
+          "reported_game_status": "OUT",
+          "injury": "Knee",
+          "practice_status": "Did Not Participate In Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
+          "red_zone_targets_last4": "2",
+          "inside5_carries_last4": "0"
+        }
+      ],
       "all_players": [
         {
           "name": "D'Andre Swift",
@@ -2433,9 +2526,9 @@
           "position": "RB",
           "td_probability": 0.4918682239336076,
           "td_probability_pct": 49.2,
-          "status": "UNKNOWN / NOT VERIFIED",
-          "reported_game_status": "UNKNOWN",
-          "injury": "",
+          "status": "UNCERTAIN: QUESTIONABLE",
+          "reported_game_status": "QUESTIONABLE",
+          "injury": "Knee",
           "practice_status": "Limited Participation in Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "2",
@@ -2448,9 +2541,9 @@
           "position": "RB",
           "td_probability": 0.33131802140472333,
           "td_probability_pct": 33.1,
-          "status": "UNKNOWN / NOT VERIFIED",
-          "reported_game_status": "UNKNOWN",
-          "injury": "",
+          "status": "UNCERTAIN: DOUBTFUL",
+          "reported_game_status": "DOUBTFUL",
+          "injury": "Ankle",
           "practice_status": "Did Not Participate In Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "1",
@@ -2568,9 +2661,9 @@
           "position": "TE",
           "td_probability": 0.1539548587128654,
           "td_probability_pct": 15.4,
-          "status": "UNKNOWN / NOT VERIFIED",
-          "reported_game_status": "UNKNOWN",
-          "injury": "",
+          "status": "EXCLUDED: REPORTED OUT",
+          "reported_game_status": "OUT",
+          "injury": "Knee",
           "practice_status": "Did Not Participate In Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "2",
@@ -2748,9 +2841,9 @@
           "position": "QB",
           "td_probability": 0.04303910332578751,
           "td_probability_pct": 4.3,
-          "status": "UNKNOWN / NOT VERIFIED",
-          "reported_game_status": "UNKNOWN",
-          "injury": "",
+          "status": "UNCERTAIN: QUESTIONABLE",
+          "reported_game_status": "QUESTIONABLE",
+          "injury": "Groin",
           "practice_status": "Limited Participation in Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "0",
@@ -2975,12 +3068,12 @@
       "weather": {
         "stadium": "MetLife Stadium",
         "roof": "OUTDOORS",
-        "temperature_f": "52.8",
-        "wind_mph_max": "9.6",
-        "gust_mph_max": "17.4",
-        "precip_probability_pct_max": "0.0",
+        "temperature_f": "52.4",
+        "wind_mph_max": "8.6",
+        "gust_mph_max": "16.1",
+        "precip_probability_pct_max": "3.0",
         "weather_flags": "NO MAJOR WEATHER FLAGS",
-        "forecast_retrieved_at_utc": "2026-12-11T05:49:04+00:00"
+        "forecast_retrieved_at_utc": "2026-12-13T04:20:24+00:00"
       },
       "favorites": [
         {
@@ -3311,8 +3404,8 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "",
-          "status_source": "NO MATCHING WEEKLY INJURY ENTRY",
+          "practice_status": "Full Participation in Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "0",
           "inside5_carries_last4": "0"
         },
@@ -3580,12 +3673,12 @@
       "weather": {
         "stadium": "Lincoln Financial Field",
         "roof": "OUTDOORS",
-        "temperature_f": "54.1",
-        "wind_mph_max": "9.7",
-        "gust_mph_max": "21.3",
-        "precip_probability_pct_max": "0.0",
+        "temperature_f": "51.5",
+        "wind_mph_max": "8.4",
+        "gust_mph_max": "18.1",
+        "precip_probability_pct_max": "2.0",
         "weather_flags": "NO MAJOR WEATHER FLAGS",
-        "forecast_retrieved_at_utc": "2026-12-11T05:49:04+00:00"
+        "forecast_retrieved_at_utc": "2026-12-13T04:20:24+00:00"
       },
       "favorites": [
         {
@@ -3613,7 +3706,7 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "Limited Participation in Practice",
+          "practice_status": "Full Participation in Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "2",
           "inside5_carries_last4": "0"
@@ -3643,8 +3736,8 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "",
-          "status_source": "NO MATCHING WEEKLY INJURY ENTRY",
+          "practice_status": "Full Participation in Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "2",
           "inside5_carries_last4": "0"
         },
@@ -3664,7 +3757,38 @@
           "inside5_carries_last4": "0"
         }
       ],
-      "excluded": [],
+      "excluded": [
+        {
+          "name": "Dallas Goedert",
+          "team": "PHI",
+          "opponent": "IND",
+          "position": "TE",
+          "td_probability": 0.11395874394394334,
+          "td_probability_pct": 11.4,
+          "status": "EXCLUDED: REPORTED OUT",
+          "reported_game_status": "OUT",
+          "injury": "Shoulder",
+          "practice_status": "Did Not Participate In Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
+          "red_zone_targets_last4": "0",
+          "inside5_carries_last4": "0"
+        },
+        {
+          "name": "Will Mallory",
+          "team": "IND",
+          "opponent": "PHI",
+          "position": "TE",
+          "td_probability": 0.009149988873787169,
+          "td_probability_pct": 0.9,
+          "status": "EXCLUDED: REPORTED OUT",
+          "reported_game_status": "OUT",
+          "injury": "Hamstring",
+          "practice_status": "Did Not Participate In Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
+          "red_zone_targets_last4": "0",
+          "inside5_carries_last4": "0"
+        }
+      ],
       "all_players": [
         {
           "name": "Jonathan Taylor",
@@ -3691,7 +3815,7 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "Limited Participation in Practice",
+          "practice_status": "Full Participation in Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "2",
           "inside5_carries_last4": "0"
@@ -3721,8 +3845,8 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "",
-          "status_source": "NO MATCHING WEEKLY INJURY ENTRY",
+          "practice_status": "Full Participation in Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "2",
           "inside5_carries_last4": "0"
         },
@@ -3793,10 +3917,10 @@
           "position": "RB",
           "td_probability": 0.14230031734428164,
           "td_probability_pct": 14.2,
-          "status": "UNKNOWN / NOT VERIFIED",
-          "reported_game_status": "UNKNOWN",
-          "injury": "",
-          "practice_status": "Limited Participation in Practice",
+          "status": "UNCERTAIN: QUESTIONABLE",
+          "reported_game_status": "QUESTIONABLE",
+          "injury": "Hamstring",
+          "practice_status": "Did Not Participate In Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "0",
           "inside5_carries_last4": "2"
@@ -3823,9 +3947,9 @@
           "position": "TE",
           "td_probability": 0.11395874394394334,
           "td_probability_pct": 11.4,
-          "status": "UNKNOWN / NOT VERIFIED",
-          "reported_game_status": "UNKNOWN",
-          "injury": "",
+          "status": "EXCLUDED: REPORTED OUT",
+          "reported_game_status": "OUT",
+          "injury": "Shoulder",
           "practice_status": "Did Not Participate In Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "0",
@@ -3901,7 +4025,7 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "Did Not Participate In Practice",
+          "practice_status": "Full Participation in Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "0",
           "inside5_carries_last4": "0"
@@ -4003,10 +4127,10 @@
           "position": "TE",
           "td_probability": 0.03082806290607914,
           "td_probability_pct": 3.1,
-          "status": "UNKNOWN / NOT VERIFIED",
-          "reported_game_status": "UNKNOWN",
-          "injury": "",
-          "practice_status": "Full Participation in Practice",
+          "status": "UNCERTAIN: QUESTIONABLE",
+          "reported_game_status": "QUESTIONABLE",
+          "injury": "Knee",
+          "practice_status": "Did Not Participate In Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "0",
           "inside5_carries_last4": "0"
@@ -4048,9 +4172,9 @@
           "position": "RB",
           "td_probability": 0.023164262994229405,
           "td_probability_pct": 2.3,
-          "status": "UNKNOWN / NOT VERIFIED",
-          "reported_game_status": "UNKNOWN",
-          "injury": "",
+          "status": "UNCERTAIN: QUESTIONABLE",
+          "reported_game_status": "QUESTIONABLE",
+          "injury": "Abdomen",
           "practice_status": "Full Participation in Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "0",
@@ -4141,8 +4265,8 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "",
-          "status_source": "NO MATCHING WEEKLY INJURY ENTRY",
+          "practice_status": "Full Participation in Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "0",
           "inside5_carries_last4": "0"
         },
@@ -4198,9 +4322,9 @@
           "position": "TE",
           "td_probability": 0.009149988873787169,
           "td_probability_pct": 0.9,
-          "status": "UNKNOWN / NOT VERIFIED",
-          "reported_game_status": "UNKNOWN",
-          "injury": "",
+          "status": "EXCLUDED: REPORTED OUT",
+          "reported_game_status": "OUT",
+          "injury": "Hamstring",
           "practice_status": "Did Not Participate In Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "0",
@@ -4290,12 +4414,12 @@
       "weather": {
         "stadium": "Northwest Stadium",
         "roof": "OUTDOORS",
-        "temperature_f": "53.3",
-        "wind_mph_max": "9.3",
-        "gust_mph_max": "23.9",
-        "precip_probability_pct_max": "0.0",
+        "temperature_f": "54.6",
+        "wind_mph_max": "9.8",
+        "gust_mph_max": "19.0",
+        "precip_probability_pct_max": "2.0",
         "weather_flags": "NO MAJOR WEATHER FLAGS",
-        "forecast_retrieved_at_utc": "2026-12-11T05:49:04+00:00"
+        "forecast_retrieved_at_utc": "2026-12-13T04:20:24+00:00"
       },
       "favorites": [
         {
@@ -4374,7 +4498,53 @@
           "inside5_carries_last4": "0"
         }
       ],
-      "excluded": [],
+      "excluded": [
+        {
+          "name": "Antonio Williams",
+          "team": "WAS",
+          "opponent": "HOU",
+          "position": "WR",
+          "td_probability": 0.17207685325516242,
+          "td_probability_pct": 17.2,
+          "status": "EXCLUDED: REPORTED OUT",
+          "reported_game_status": "OUT",
+          "injury": "Knee",
+          "practice_status": "Did Not Participate In Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
+          "red_zone_targets_last4": "2",
+          "inside5_carries_last4": "0"
+        },
+        {
+          "name": "Kayshon Boutte",
+          "team": "HOU",
+          "opponent": "WAS",
+          "position": "WR",
+          "td_probability": 0.08736841453889255,
+          "td_probability_pct": 8.7,
+          "status": "EXCLUDED: REPORTED OUT",
+          "reported_game_status": "OUT",
+          "injury": "Hip",
+          "practice_status": "Did Not Participate In Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
+          "red_zone_targets_last4": "0",
+          "inside5_carries_last4": "0"
+        },
+        {
+          "name": "Luke McCaffrey",
+          "team": "WAS",
+          "opponent": "HOU",
+          "position": "WR",
+          "td_probability": 0.010341155322972606,
+          "td_probability_pct": 1.0,
+          "status": "EXCLUDED: REPORTED OUT",
+          "reported_game_status": "OUT",
+          "injury": "Neck",
+          "practice_status": "Did Not Participate In Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
+          "red_zone_targets_last4": "0",
+          "inside5_carries_last4": "0"
+        }
+      ],
       "all_players": [
         {
           "name": "Nico Collins",
@@ -4518,11 +4688,11 @@
           "position": "WR",
           "td_probability": 0.18618652048301398,
           "td_probability_pct": 18.6,
-          "status": "UNKNOWN / NOT VERIFIED",
-          "reported_game_status": "UNKNOWN",
-          "injury": "",
-          "practice_status": "",
-          "status_source": "NO MATCHING WEEKLY INJURY ENTRY",
+          "status": "UNCERTAIN: QUESTIONABLE",
+          "reported_game_status": "QUESTIONABLE",
+          "injury": "Shoulder",
+          "practice_status": "Full Participation in Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "0",
           "inside5_carries_last4": "0"
         },
@@ -4548,9 +4718,9 @@
           "position": "WR",
           "td_probability": 0.17207685325516242,
           "td_probability_pct": 17.2,
-          "status": "UNKNOWN / NOT VERIFIED",
-          "reported_game_status": "UNKNOWN",
-          "injury": "",
+          "status": "EXCLUDED: REPORTED OUT",
+          "reported_game_status": "OUT",
+          "injury": "Knee",
           "practice_status": "Did Not Participate In Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "2",
@@ -4566,7 +4736,7 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "Limited Participation in Practice",
+          "practice_status": "Full Participation in Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "0",
           "inside5_carries_last4": "1"
@@ -4653,9 +4823,9 @@
           "position": "WR",
           "td_probability": 0.08736841453889255,
           "td_probability_pct": 8.7,
-          "status": "UNKNOWN / NOT VERIFIED",
-          "reported_game_status": "UNKNOWN",
-          "injury": "",
+          "status": "EXCLUDED: REPORTED OUT",
+          "reported_game_status": "OUT",
+          "injury": "Hip",
           "practice_status": "Did Not Participate In Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "0",
@@ -4836,8 +5006,8 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "",
-          "status_source": "NO MATCHING WEEKLY INJURY ENTRY",
+          "practice_status": "Full Participation in Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "0",
           "inside5_carries_last4": "0"
         },
@@ -4878,9 +5048,9 @@
           "position": "WR",
           "td_probability": 0.010341155322972606,
           "td_probability_pct": 1.0,
-          "status": "UNKNOWN / NOT VERIFIED",
-          "reported_game_status": "UNKNOWN",
-          "injury": "",
+          "status": "EXCLUDED: REPORTED OUT",
+          "reported_game_status": "OUT",
+          "injury": "Neck",
           "practice_status": "Did Not Participate In Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "0",
@@ -4971,8 +5141,8 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "",
-          "status_source": "NO MATCHING WEEKLY INJURY ENTRY",
+          "practice_status": "Full Participation in Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "0",
           "inside5_carries_last4": "0"
         },
@@ -5045,12 +5215,12 @@
       "weather": {
         "stadium": "Paycor Stadium",
         "roof": "OUTDOORS",
-        "temperature_f": "49.9",
-        "wind_mph_max": "5.5",
-        "gust_mph_max": "20.1",
-        "precip_probability_pct_max": "90.0",
+        "temperature_f": "49.3",
+        "wind_mph_max": "8.4",
+        "gust_mph_max": "23.5",
+        "precip_probability_pct_max": "46.0",
         "weather_flags": "NO MAJOR WEATHER FLAGS",
-        "forecast_retrieved_at_utc": "2026-12-11T05:49:04+00:00"
+        "forecast_retrieved_at_utc": "2026-12-13T04:20:24+00:00"
       },
       "favorites": [
         {
@@ -5291,7 +5461,7 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "Limited Participation in Practice",
+          "practice_status": "Full Participation in Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "1",
           "inside5_carries_last4": "0"
@@ -5366,7 +5536,7 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "Limited Participation in Practice",
+          "practice_status": "Full Participation in Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "0",
           "inside5_carries_last4": "2"
@@ -5670,7 +5840,7 @@
         "gust_mph_max": "",
         "precip_probability_pct_max": "",
         "weather_flags": "INDOOR",
-        "forecast_retrieved_at_utc": "2026-12-11T05:49:04+00:00"
+        "forecast_retrieved_at_utc": "2026-12-13T04:20:24+00:00"
       },
       "favorites": [
         {
@@ -5749,7 +5919,23 @@
           "inside5_carries_last4": "0"
         }
       ],
-      "excluded": [],
+      "excluded": [
+        {
+          "name": "Kimani Vidal",
+          "team": "LAC",
+          "opponent": "LV",
+          "position": "RB",
+          "td_probability": 0.13424245982647526,
+          "td_probability_pct": 13.4,
+          "status": "EXCLUDED: REPORTED OUT",
+          "reported_game_status": "OUT",
+          "injury": "Knee",
+          "practice_status": "Did Not Participate In Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
+          "red_zone_targets_last4": "0",
+          "inside5_carries_last4": "0"
+        }
+      ],
       "all_players": [
         {
           "name": "Ashton Jeanty",
@@ -5863,11 +6049,11 @@
           "position": "TE",
           "td_probability": 0.16235644665179996,
           "td_probability_pct": 16.2,
-          "status": "UNKNOWN / NOT VERIFIED",
-          "reported_game_status": "UNKNOWN",
-          "injury": "",
-          "practice_status": "",
-          "status_source": "NO MATCHING WEEKLY INJURY ENTRY",
+          "status": "UNCERTAIN: QUESTIONABLE",
+          "reported_game_status": "QUESTIONABLE",
+          "injury": "Ankle",
+          "practice_status": "Limited Participation in Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "0",
           "inside5_carries_last4": "0"
         },
@@ -5893,11 +6079,11 @@
           "position": "WR",
           "td_probability": 0.1498799546976497,
           "td_probability_pct": 15.0,
-          "status": "UNKNOWN / NOT VERIFIED",
-          "reported_game_status": "UNKNOWN",
-          "injury": "",
-          "practice_status": "",
-          "status_source": "NO MATCHING WEEKLY INJURY ENTRY",
+          "status": "UNCERTAIN: QUESTIONABLE",
+          "reported_game_status": "QUESTIONABLE",
+          "injury": "Back",
+          "practice_status": "Did Not Participate In Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "1",
           "inside5_carries_last4": "0"
         },
@@ -5923,11 +6109,11 @@
           "position": "RB",
           "td_probability": 0.13424245982647526,
           "td_probability_pct": 13.4,
-          "status": "UNKNOWN / NOT VERIFIED",
-          "reported_game_status": "UNKNOWN",
-          "injury": "",
-          "practice_status": "",
-          "status_source": "NO MATCHING WEEKLY INJURY ENTRY",
+          "status": "EXCLUDED: REPORTED OUT",
+          "reported_game_status": "OUT",
+          "injury": "Knee",
+          "practice_status": "Did Not Participate In Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "0",
           "inside5_carries_last4": "0"
         },
@@ -5986,8 +6172,8 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "",
-          "status_source": "NO MATCHING WEEKLY INJURY ENTRY",
+          "practice_status": "Limited Participation in Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "4",
           "inside5_carries_last4": "0"
         },
@@ -6091,8 +6277,8 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "",
-          "status_source": "NO MATCHING WEEKLY INJURY ENTRY",
+          "practice_status": "Full Participation in Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "0",
           "inside5_carries_last4": "0"
         },
@@ -6163,11 +6349,11 @@
           "position": "WR",
           "td_probability": 0.013738632495215506,
           "td_probability_pct": 1.4,
-          "status": "UNKNOWN / NOT VERIFIED",
-          "reported_game_status": "UNKNOWN",
-          "injury": "",
-          "practice_status": "",
-          "status_source": "NO MATCHING WEEKLY INJURY ENTRY",
+          "status": "UNCERTAIN: QUESTIONABLE",
+          "reported_game_status": "QUESTIONABLE",
+          "injury": "Groin",
+          "practice_status": "Limited Participation in Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "1",
           "inside5_carries_last4": "0"
         },
@@ -6240,12 +6426,12 @@
       "weather": {
         "stadium": "Lumen Field",
         "roof": "OUTDOORS",
-        "temperature_f": "44.6",
-        "wind_mph_max": "5.5",
-        "gust_mph_max": "19.9",
-        "precip_probability_pct_max": "74.0",
+        "temperature_f": "46.8",
+        "wind_mph_max": "5.4",
+        "gust_mph_max": "10.5",
+        "precip_probability_pct_max": "78.0",
         "weather_flags": "NO MAJOR WEATHER FLAGS",
-        "forecast_retrieved_at_utc": "2026-12-11T05:49:04+00:00"
+        "forecast_retrieved_at_utc": "2026-12-13T04:20:24+00:00"
       },
       "favorites": [
         {
@@ -6258,8 +6444,8 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "",
-          "status_source": "NO MATCHING WEEKLY INJURY ENTRY",
+          "practice_status": "Full Participation in Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "0",
           "inside5_carries_last4": "0"
         },
@@ -6288,7 +6474,7 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "Limited Participation in Practice",
+          "practice_status": "Did Not Participate In Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "3",
           "inside5_carries_last4": "0"
@@ -6318,7 +6504,7 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "Did Not Participate In Practice",
+          "practice_status": "Limited Participation in Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "2",
           "inside5_carries_last4": "2"
@@ -6336,8 +6522,8 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "",
-          "status_source": "NO MATCHING WEEKLY INJURY ENTRY",
+          "practice_status": "Full Participation in Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "0",
           "inside5_carries_last4": "0"
         },
@@ -6366,7 +6552,7 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "Limited Participation in Practice",
+          "practice_status": "Did Not Participate In Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "3",
           "inside5_carries_last4": "0"
@@ -6396,7 +6582,7 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "Did Not Participate In Practice",
+          "practice_status": "Limited Participation in Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "2",
           "inside5_carries_last4": "2"
@@ -6441,8 +6627,8 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "",
-          "status_source": "NO MATCHING WEEKLY INJURY ENTRY",
+          "practice_status": "Full Participation in Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "0",
           "inside5_carries_last4": "0"
         },
@@ -6723,9 +6909,9 @@
           "position": "RB",
           "td_probability": 0.028691653762463656,
           "td_probability_pct": 2.9,
-          "status": "UNKNOWN / NOT VERIFIED",
-          "reported_game_status": "UNKNOWN",
-          "injury": "",
+          "status": "UNCERTAIN: QUESTIONABLE",
+          "reported_game_status": "QUESTIONABLE",
+          "injury": "Hamstring",
           "practice_status": "Limited Participation in Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "0",
@@ -6890,12 +7076,12 @@
       "weather": {
         "stadium": "Levi's Stadium",
         "roof": "OUTDOORS",
-        "temperature_f": "56.8",
-        "wind_mph_max": "4.0",
-        "gust_mph_max": "6.0",
-        "precip_probability_pct_max": "0.0",
+        "temperature_f": "58.7",
+        "wind_mph_max": "9.5",
+        "gust_mph_max": "14.3",
+        "precip_probability_pct_max": "1.0",
         "weather_flags": "NO MAJOR WEATHER FLAGS",
-        "forecast_retrieved_at_utc": "2026-12-11T05:49:04+00:00"
+        "forecast_retrieved_at_utc": "2026-12-13T04:20:24+00:00"
       },
       "favorites": [
         {
@@ -6908,8 +7094,8 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "",
-          "status_source": "NO MATCHING WEEKLY INJURY ENTRY",
+          "practice_status": "Full Participation in Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "7",
           "inside5_carries_last4": "2"
         },
@@ -6923,7 +7109,7 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "Did Not Participate In Practice",
+          "practice_status": "Full Participation in Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "2",
           "inside5_carries_last4": "0"
@@ -6965,10 +7151,10 @@
           "position": "WR",
           "td_probability": 0.350552095209854,
           "td_probability_pct": 35.1,
-          "status": "UNKNOWN / NOT VERIFIED",
-          "reported_game_status": "UNKNOWN",
-          "injury": "",
-          "practice_status": "Did Not Participate In Practice",
+          "status": "UNCERTAIN: QUESTIONABLE",
+          "reported_game_status": "QUESTIONABLE",
+          "injury": "Achilles",
+          "practice_status": "Limited Participation in Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "5",
           "inside5_carries_last4": "0"
@@ -6986,8 +7172,8 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "",
-          "status_source": "NO MATCHING WEEKLY INJURY ENTRY",
+          "practice_status": "Full Participation in Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "7",
           "inside5_carries_last4": "2"
         },
@@ -7001,7 +7187,7 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "Did Not Participate In Practice",
+          "practice_status": "Full Participation in Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "2",
           "inside5_carries_last4": "0"
@@ -7043,10 +7229,10 @@
           "position": "WR",
           "td_probability": 0.350552095209854,
           "td_probability_pct": 35.1,
-          "status": "UNKNOWN / NOT VERIFIED",
-          "reported_game_status": "UNKNOWN",
-          "injury": "",
-          "practice_status": "Did Not Participate In Practice",
+          "status": "UNCERTAIN: QUESTIONABLE",
+          "reported_game_status": "QUESTIONABLE",
+          "injury": "Achilles",
+          "practice_status": "Limited Participation in Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "5",
           "inside5_carries_last4": "0"
@@ -7058,10 +7244,10 @@
           "position": "WR",
           "td_probability": 0.26787755134306424,
           "td_probability_pct": 26.8,
-          "status": "UNKNOWN / NOT VERIFIED",
-          "reported_game_status": "UNKNOWN",
-          "injury": "",
-          "practice_status": "Did Not Participate In Practice",
+          "status": "UNCERTAIN: QUESTIONABLE",
+          "reported_game_status": "QUESTIONABLE",
+          "injury": "Shoulder",
+          "practice_status": "Limited Participation in Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "2",
           "inside5_carries_last4": "0"
@@ -7076,8 +7262,8 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "",
-          "status_source": "NO MATCHING WEEKLY INJURY ENTRY",
+          "practice_status": "Full Participation in Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "1",
           "inside5_carries_last4": "0"
         },
@@ -7106,8 +7292,8 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "",
-          "status_source": "NO MATCHING WEEKLY INJURY ENTRY",
+          "practice_status": "Did Not Participate In Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "3",
           "inside5_carries_last4": "0"
         },
@@ -7256,7 +7442,7 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "Did Not Participate In Practice",
+          "practice_status": "Full Participation in Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "0",
           "inside5_carries_last4": "0"
@@ -7286,7 +7472,7 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "Limited Participation in Practice",
+          "practice_status": "Full Participation in Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "0",
           "inside5_carries_last4": "0"
@@ -7495,12 +7681,12 @@
       "weather": {
         "stadium": "Lambeau Field",
         "roof": "OUTDOORS",
-        "temperature_f": "30.0",
-        "wind_mph_max": "5.5",
-        "gust_mph_max": "10.7",
+        "temperature_f": "26.0",
+        "wind_mph_max": "4.0",
+        "gust_mph_max": "16.3",
         "precip_probability_pct_max": "0.0",
         "weather_flags": "FREEZING TEMPERATURE",
-        "forecast_retrieved_at_utc": "2026-12-11T05:49:04+00:00"
+        "forecast_retrieved_at_utc": "2026-12-13T04:20:24+00:00"
       },
       "favorites": [
         {
@@ -7579,7 +7765,23 @@
           "inside5_carries_last4": "4"
         }
       ],
-      "excluded": [],
+      "excluded": [
+        {
+          "name": "Skyy Moore",
+          "team": "GB",
+          "opponent": "BUF",
+          "position": "WR",
+          "td_probability": 0.05425759483407044,
+          "td_probability_pct": 5.4,
+          "status": "EXCLUDED: REPORTED OUT",
+          "reported_game_status": "OUT",
+          "injury": "Rib",
+          "practice_status": "Did Not Participate In Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
+          "red_zone_targets_last4": "0",
+          "inside5_carries_last4": "0"
+        }
+      ],
       "all_players": [
         {
           "name": "James Cook",
@@ -7693,9 +7895,9 @@
           "position": "RB",
           "td_probability": 0.21833107638277532,
           "td_probability_pct": 21.8,
-          "status": "UNKNOWN / NOT VERIFIED",
-          "reported_game_status": "UNKNOWN",
-          "injury": "",
+          "status": "UNCERTAIN: QUESTIONABLE",
+          "reported_game_status": "QUESTIONABLE",
+          "injury": "Finger",
           "practice_status": "Limited Participation in Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "1",
@@ -7903,9 +8105,9 @@
           "position": "WR",
           "td_probability": 0.05425759483407044,
           "td_probability_pct": 5.4,
-          "status": "UNKNOWN / NOT VERIFIED",
-          "reported_game_status": "UNKNOWN",
-          "injury": "",
+          "status": "EXCLUDED: REPORTED OUT",
+          "reported_game_status": "OUT",
+          "injury": "Rib",
           "practice_status": "Did Not Participate In Practice",
           "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "0",
@@ -8100,12 +8302,12 @@
       "weather": {
         "stadium": "EverBank Stadium",
         "roof": "OUTDOORS",
-        "temperature_f": "64.2",
-        "wind_mph_max": "3.6",
-        "gust_mph_max": "17.2",
-        "precip_probability_pct_max": "56.0",
-        "weather_flags": "NO MAJOR WEATHER FLAGS",
-        "forecast_retrieved_at_utc": "2026-12-11T05:49:04+00:00"
+        "temperature_f": "62.5",
+        "wind_mph_max": "5.2",
+        "gust_mph_max": "10.7",
+        "precip_probability_pct_max": "97.0",
+        "weather_flags": "RAIN FORECAST",
+        "forecast_retrieved_at_utc": "2026-12-13T04:20:24+00:00"
       },
       "favorites": [
         {
@@ -8118,8 +8320,8 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "",
-          "status_source": "NO MATCHING WEEKLY INJURY ENTRY",
+          "practice_status": "Limited Participation in Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "10",
           "inside5_carries_last4": "0"
         },
@@ -8148,8 +8350,8 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "",
-          "status_source": "NO MATCHING WEEKLY INJURY ENTRY",
+          "practice_status": "Limited Participation in Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "5",
           "inside5_carries_last4": "0"
         },
@@ -8178,8 +8380,8 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "",
-          "status_source": "NO MATCHING WEEKLY INJURY ENTRY",
+          "practice_status": "Limited Participation in Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "1",
           "inside5_carries_last4": "4"
         }
@@ -8196,8 +8398,8 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "",
-          "status_source": "NO MATCHING WEEKLY INJURY ENTRY",
+          "practice_status": "Limited Participation in Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "10",
           "inside5_carries_last4": "0"
         },
@@ -8226,8 +8428,8 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "",
-          "status_source": "NO MATCHING WEEKLY INJURY ENTRY",
+          "practice_status": "Limited Participation in Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "5",
           "inside5_carries_last4": "0"
         },
@@ -8256,8 +8458,8 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "",
-          "status_source": "NO MATCHING WEEKLY INJURY ENTRY",
+          "practice_status": "Limited Participation in Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "1",
           "inside5_carries_last4": "4"
         },
@@ -8346,8 +8548,8 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "",
-          "status_source": "NO MATCHING WEEKLY INJURY ENTRY",
+          "practice_status": "Full Participation in Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "1",
           "inside5_carries_last4": "0"
         },
@@ -8361,8 +8563,8 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "",
-          "status_source": "NO MATCHING WEEKLY INJURY ENTRY",
+          "practice_status": "Full Participation in Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "3",
           "inside5_carries_last4": "0"
         },
@@ -8406,8 +8608,8 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "",
-          "status_source": "NO MATCHING WEEKLY INJURY ENTRY",
+          "practice_status": "Full Participation in Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "1",
           "inside5_carries_last4": "0"
         },
@@ -8601,8 +8803,8 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "",
-          "status_source": "NO MATCHING WEEKLY INJURY ENTRY",
+          "practice_status": "Limited Participation in Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "0",
           "inside5_carries_last4": "0"
         },
@@ -8646,8 +8848,8 @@
           "status": "UNKNOWN / NOT VERIFIED",
           "reported_game_status": "UNKNOWN",
           "injury": "",
-          "practice_status": "",
-          "status_source": "NO MATCHING WEEKLY INJURY ENTRY",
+          "practice_status": "Limited Participation in Practice",
+          "status_source": "NFLVERSE INJURY FEED (CURRENT FILE)",
           "red_zone_targets_last4": "0",
           "inside5_carries_last4": "0"
         },
