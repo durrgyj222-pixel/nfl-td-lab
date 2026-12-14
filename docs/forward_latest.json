@@ -1,8 +1,48 @@
 {
   "archived_games": 128,
-  "archived_player_rows_in_graded_games": 3647,
-  "brier_on_graded_rows": 0.13857,
+  "archived_player_rows_in_graded_games": 4070,
+  "brier_on_graded_rows": 0.13919,
   "games": [
+    {
+      "archived_players": 29,
+      "brier_scored_rows": 0.14998,
+      "forecast_generated_at_utc": "2026-12-13T04:20:25Z",
+      "game": "TEN @ DET",
+      "graded_players": 18,
+      "scorers": 5,
+      "season": 2026,
+      "week": 14
+    },
+    {
+      "archived_players": 32,
+      "brier_scored_rows": 0.20213,
+      "forecast_generated_at_utc": "2026-12-13T04:20:25Z",
+      "game": "TB @ BAL",
+      "graded_players": 22,
+      "scorers": 6,
+      "season": 2026,
+      "week": 14
+    },
+    {
+      "archived_players": 37,
+      "brier_scored_rows": 0.10545,
+      "forecast_generated_at_utc": "2026-12-13T04:20:25Z",
+      "game": "NYG @ SEA",
+      "graded_players": 23,
+      "scorers": 4,
+      "season": 2026,
+      "week": 14
+    },
+    {
+      "archived_players": 34,
+      "brier_scored_rows": 0.25045,
+      "forecast_generated_at_utc": "2026-12-13T04:20:25Z",
+      "game": "NO @ CAR",
+      "graded_players": 20,
+      "scorers": 8,
+      "season": 2026,
+      "week": 14
+    },
     {
       "archived_players": 34,
       "brier_scored_rows": 0.07095,
@@ -10,6 +50,86 @@
       "game": "MIN @ NE",
       "graded_players": 19,
       "scorers": 1,
+      "season": 2026,
+      "week": 14
+    },
+    {
+      "archived_players": 32,
+      "brier_scored_rows": 0.18731,
+      "forecast_generated_at_utc": "2026-12-13T04:20:25Z",
+      "game": "LAC @ LV",
+      "graded_players": 23,
+      "scorers": 6,
+      "season": 2026,
+      "week": 14
+    },
+    {
+      "archived_players": 34,
+      "brier_scored_rows": 0.13075,
+      "forecast_generated_at_utc": "2026-12-13T04:20:25Z",
+      "game": "LA @ SF",
+      "graded_players": 22,
+      "scorers": 3,
+      "season": 2026,
+      "week": 14
+    },
+    {
+      "archived_players": 35,
+      "brier_scored_rows": 0.13602,
+      "forecast_generated_at_utc": "2026-12-13T04:20:25Z",
+      "game": "KC @ CIN",
+      "graded_players": 24,
+      "scorers": 4,
+      "season": 2026,
+      "week": 14
+    },
+    {
+      "archived_players": 41,
+      "brier_scored_rows": 0.10123,
+      "forecast_generated_at_utc": "2026-12-13T04:20:25Z",
+      "game": "IND @ PHI",
+      "graded_players": 25,
+      "scorers": 3,
+      "season": 2026,
+      "week": 14
+    },
+    {
+      "archived_players": 44,
+      "brier_scored_rows": 0.13131,
+      "forecast_generated_at_utc": "2026-12-13T04:20:25Z",
+      "game": "HOU @ WAS",
+      "graded_players": 21,
+      "scorers": 3,
+      "season": 2026,
+      "week": 14
+    },
+    {
+      "archived_players": 34,
+      "brier_scored_rows": 0.08115,
+      "forecast_generated_at_utc": "2026-12-13T04:20:25Z",
+      "game": "DEN @ NYJ",
+      "graded_players": 25,
+      "scorers": 3,
+      "season": 2026,
+      "week": 14
+    },
+    {
+      "archived_players": 36,
+      "brier_scored_rows": 0.16527,
+      "forecast_generated_at_utc": "2026-12-13T04:20:25Z",
+      "game": "CHI @ MIA",
+      "graded_players": 20,
+      "scorers": 5,
+      "season": 2026,
+      "week": 14
+    },
+    {
+      "archived_players": 35,
+      "brier_scored_rows": 0.12097,
+      "forecast_generated_at_utc": "2026-12-13T04:20:25Z",
+      "game": "ATL @ CLE",
+      "graded_players": 20,
+      "scorers": 4,
       "season": 2026,
       "week": 14
     },
@@ -682,134 +802,14 @@
       "scorers": 6,
       "season": 2026,
       "week": 9
-    },
-    {
-      "archived_players": 30,
-      "brier_scored_rows": 0.20072,
-      "forecast_generated_at_utc": "2026-11-08T17:54:30Z",
-      "game": "DAL @ IND",
-      "graded_players": 17,
-      "scorers": 5,
-      "season": 2026,
-      "week": 9
-    },
-    {
-      "archived_players": 29,
-      "brier_scored_rows": 0.12591,
-      "forecast_generated_at_utc": "2026-11-08T17:54:30Z",
-      "game": "CLE @ NO",
-      "graded_players": 19,
-      "scorers": 3,
-      "season": 2026,
-      "week": 9
-    },
-    {
-      "archived_players": 31,
-      "brier_scored_rows": 0.15997,
-      "forecast_generated_at_utc": "2026-11-07T17:43:55Z",
-      "game": "CIN @ ATL",
-      "graded_players": 20,
-      "scorers": 5,
-      "season": 2026,
-      "week": 9
-    },
-    {
-      "archived_players": 31,
-      "brier_scored_rows": 0.05076,
-      "forecast_generated_at_utc": "2026-11-10T00:43:33Z",
-      "game": "BUF @ MIN",
-      "graded_players": 20,
-      "scorers": 1,
-      "season": 2026,
-      "week": 9
-    },
-    {
-      "archived_players": 29,
-      "brier_scored_rows": 0.08302,
-      "forecast_generated_at_utc": "2026-11-08T17:54:30Z",
-      "game": "ARI @ SEA",
-      "graded_players": 17,
-      "scorers": 1,
-      "season": 2026,
-      "week": 9
-    },
-    {
-      "archived_players": 28,
-      "brier_scored_rows": 0.26407,
-      "forecast_generated_at_utc": "2026-11-01T17:55:22Z",
-      "game": "TEN @ CIN",
-      "graded_players": 16,
-      "scorers": 7,
-      "season": 2026,
-      "week": 8
-    },
-    {
-      "archived_players": 39,
-      "brier_scored_rows": 0.09925,
-      "forecast_generated_at_utc": "2026-11-01T17:55:22Z",
-      "game": "PHI @ WAS",
-      "graded_players": 21,
-      "scorers": 3,
-      "season": 2026,
-      "week": 8
-    },
-    {
-      "archived_players": 30,
-      "brier_scored_rows": 0.17992,
-      "forecast_generated_at_utc": "2026-11-01T17:55:22Z",
-      "game": "NE @ MIA",
-      "graded_players": 21,
-      "scorers": 5,
-      "season": 2026,
-      "week": 8
-    },
-    {
-      "archived_players": 27,
-      "brier_scored_rows": 0.13237,
-      "forecast_generated_at_utc": "2026-11-01T17:55:22Z",
-      "game": "MIN @ DET",
-      "graded_players": 17,
-      "scorers": 4,
-      "season": 2026,
-      "week": 8
-    },
-    {
-      "archived_players": 32,
-      "brier_scored_rows": 0.24131,
-      "forecast_generated_at_utc": "2026-11-01T17:55:22Z",
-      "game": "LV @ NYJ",
-      "graded_players": 19,
-      "scorers": 6,
-      "season": 2026,
-      "week": 8
-    },
-    {
-      "archived_players": 32,
-      "brier_scored_rows": 0.06655,
-      "forecast_generated_at_utc": "2026-11-01T17:55:22Z",
-      "game": "LAC @ LA",
-      "graded_players": 20,
-      "scorers": 3,
-      "season": 2026,
-      "week": 8
-    },
-    {
-      "archived_players": 31,
-      "brier_scored_rows": 0.20963,
-      "forecast_generated_at_utc": "2026-11-01T17:55:22Z",
-      "game": "KC @ DEN",
-      "graded_players": 25,
-      "scorers": 6,
-      "season": 2026,
-      "week": 8
     }
   ],
-  "generated_at_utc": "2026-12-11T12:14:04Z",
-  "graded_games": 114,
-  "graded_player_rows": 2368,
+  "generated_at_utc": "2026-12-14T03:44:52Z",
+  "graded_games": 126,
+  "graded_player_rows": 2631,
   "important_limitation": "Graded subset requires same-week stat row and excludes flagged OUT players. This is NOT a complete active-roster evaluation; missing rows do NOT equal zero touchdowns.",
   "model": "phase7",
   "schema_version": 1,
-  "scoring_rate_on_graded_rows": 0.19088,
-  "ungraded_player_rows": 1279
+  "scoring_rate_on_graded_rows": 0.19232,
+  "ungraded_player_rows": 1439
 }
