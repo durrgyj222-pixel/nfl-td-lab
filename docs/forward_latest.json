@@ -1,7 +1,7 @@
 {
   "archived_games": 128,
-  "archived_player_rows_in_graded_games": 4104,
-  "brier_on_graded_rows": 0.1399,
+  "archived_player_rows_in_graded_games": 4138,
+  "brier_on_graded_rows": 0.13931,
   "games": [
     {
       "archived_players": 29,
@@ -20,6 +20,16 @@
       "game": "TB @ BAL",
       "graded_players": 22,
       "scorers": 6,
+      "season": 2026,
+      "week": 14
+    },
+    {
+      "archived_players": 34,
+      "brier_scored_rows": 0.06809,
+      "forecast_generated_at_utc": "2026-12-14T03:44:34Z",
+      "game": "PIT @ JAX",
+      "graded_players": 22,
+      "scorers": 2,
       "season": 2026,
       "week": 14
     },
@@ -792,24 +802,14 @@
       "scorers": 9,
       "season": 2026,
       "week": 9
-    },
-    {
-      "archived_players": 25,
-      "brier_scored_rows": 0.05784,
-      "forecast_generated_at_utc": "2026-11-08T17:54:30Z",
-      "game": "DET @ MIA",
-      "graded_players": 18,
-      "scorers": 1,
-      "season": 2026,
-      "week": 9
     }
   ],
-  "generated_at_utc": "2026-12-14T10:56:34Z",
-  "graded_games": 127,
-  "graded_player_rows": 2654,
+  "generated_at_utc": "2026-12-15T10:58:21Z",
+  "graded_games": 128,
+  "graded_player_rows": 2676,
   "important_limitation": "Graded subset requires same-week stat row and excludes flagged OUT players. This is NOT a complete active-roster evaluation; missing rows do NOT equal zero touchdowns.",
   "model": "phase7",
   "schema_version": 1,
-  "scoring_rate_on_graded_rows": 0.19405,
-  "ungraded_player_rows": 1450
+  "scoring_rate_on_graded_rows": 0.1932,
+  "ungraded_player_rows": 1462
 }
