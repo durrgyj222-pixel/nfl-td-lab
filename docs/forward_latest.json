@@ -1,5 +1,5 @@
 {
-  "archived_games": 128,
+  "archived_games": 144,
   "archived_player_rows_in_graded_games": 4138,
   "brier_on_graded_rows": 0.13931,
   "games": [
@@ -804,7 +804,7 @@
       "week": 9
     }
   ],
-  "generated_at_utc": "2026-12-15T10:58:21Z",
+  "generated_at_utc": "2026-12-15T13:20:47Z",
   "graded_games": 128,
   "graded_player_rows": 2676,
   "important_limitation": "Graded subset requires same-week stat row and excludes flagged OUT players. This is NOT a complete active-roster evaluation; missing rows do NOT equal zero touchdowns.",
