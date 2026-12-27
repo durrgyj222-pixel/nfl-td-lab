@@ -1,8 +1,18 @@
 {
   "archived_games": 160,
-  "archived_player_rows_in_graded_games": 4858,
-  "brier_on_graded_rows": 0.13997,
+  "archived_player_rows_in_graded_games": 4934,
+  "brier_on_graded_rows": 0.14005,
   "games": [
+    {
+      "archived_players": 42,
+      "brier_scored_rows": 0.12417,
+      "forecast_generated_at_utc": "2026-12-26T17:38:57Z",
+      "game": "WAS @ MIN",
+      "graded_players": 22,
+      "scorers": 3,
+      "season": 2026,
+      "week": 16
+    },
     {
       "archived_players": 33,
       "brier_scored_rows": 0.08857,
@@ -30,6 +40,16 @@
       "game": "GB @ CHI",
       "graded_players": 22,
       "scorers": 4,
+      "season": 2026,
+      "week": 16
+    },
+    {
+      "archived_players": 34,
+      "brier_scored_rows": 0.16876,
+      "forecast_generated_at_utc": "2026-12-26T17:38:57Z",
+      "game": "CIN @ IND",
+      "graded_players": 21,
+      "scorers": 7,
       "season": 2026,
       "week": 16
     },
@@ -782,34 +802,14 @@
       "scorers": 4,
       "season": 2026,
       "week": 11
-    },
-    {
-      "archived_players": 41,
-      "brier_scored_rows": 0.16516,
-      "forecast_generated_at_utc": "2026-11-12T19:52:26Z",
-      "game": "WAS @ NYG",
-      "graded_players": 22,
-      "scorers": 5,
-      "season": 2026,
-      "week": 10
-    },
-    {
-      "archived_players": 29,
-      "brier_scored_rows": 0.20459,
-      "forecast_generated_at_utc": "2026-11-15T18:47:52Z",
-      "game": "SF @ DAL",
-      "graded_players": 17,
-      "scorers": 6,
-      "season": 2026,
-      "week": 10
     }
   ],
-  "generated_at_utc": "2026-12-26T17:39:14Z",
-  "graded_games": 148,
-  "graded_player_rows": 3115,
+  "generated_at_utc": "2026-12-27T18:01:08Z",
+  "graded_games": 150,
+  "graded_player_rows": 3158,
   "important_limitation": "Graded subset requires same-week stat row and excludes flagged OUT players. This is NOT a complete active-roster evaluation; missing rows do NOT equal zero touchdowns.",
   "model": "phase7",
   "schema_version": 1,
-  "scoring_rate_on_graded_rows": 0.19422,
-  "ungraded_player_rows": 1743
+  "scoring_rate_on_graded_rows": 0.19474,
+  "ungraded_player_rows": 1776
 }
