@@ -1,7 +1,7 @@
 {
   "archived_games": 160,
-  "archived_player_rows_in_graded_games": 5177,
-  "brier_on_graded_rows": 0.1391,
+  "archived_player_rows_in_graded_games": 5250,
+  "brier_on_graded_rows": 0.13872,
   "games": [
     {
       "archived_players": 42,
@@ -34,6 +34,16 @@
       "week": 16
     },
     {
+      "archived_players": 37,
+      "brier_scored_rows": 0.07892,
+      "forecast_generated_at_utc": "2026-12-27T18:00:53Z",
+      "game": "SF @ KC",
+      "graded_players": 23,
+      "scorers": 2,
+      "season": 2026,
+      "week": 16
+    },
+    {
       "archived_players": 33,
       "brier_scored_rows": 0.14758,
       "forecast_generated_at_utc": "2026-12-26T17:38:57Z",
@@ -60,6 +70,16 @@
       "game": "LA @ SEA",
       "graded_players": 19,
       "scorers": 3,
+      "season": 2026,
+      "week": 16
+    },
+    {
+      "archived_players": 36,
+      "brier_scored_rows": 0.14464,
+      "forecast_generated_at_utc": "2026-12-27T18:00:53Z",
+      "game": "JAX @ DAL",
+      "graded_players": 24,
+      "scorers": 5,
       "season": 2026,
       "week": 16
     },
@@ -782,34 +802,14 @@
       "scorers": 4,
       "season": 2026,
       "week": 11
-    },
-    {
-      "archived_players": 32,
-      "brier_scored_rows": 0.076,
-      "forecast_generated_at_utc": "2026-11-21T19:09:49Z",
-      "game": "NO @ CHI",
-      "graded_players": 23,
-      "scorers": 3,
-      "season": 2026,
-      "week": 11
-    },
-    {
-      "archived_players": 35,
-      "brier_scored_rows": 0.09218,
-      "forecast_generated_at_utc": "2026-11-22T19:31:55Z",
-      "game": "MIN @ SF",
-      "graded_players": 25,
-      "scorers": 4,
-      "season": 2026,
-      "week": 11
     }
   ],
-  "generated_at_utc": "2026-12-28T03:08:17Z",
-  "graded_games": 157,
-  "graded_player_rows": 3297,
+  "generated_at_utc": "2026-12-28T23:29:53Z",
+  "graded_games": 159,
+  "graded_player_rows": 3344,
   "important_limitation": "Graded subset requires same-week stat row and excludes flagged OUT players. This is NOT a complete active-roster evaluation; missing rows do NOT equal zero touchdowns.",
   "model": "phase7",
   "schema_version": 1,
-  "scoring_rate_on_graded_rows": 0.19321,
-  "ungraded_player_rows": 1880
+  "scoring_rate_on_graded_rows": 0.19258,
+  "ungraded_player_rows": 1906
 }
