@@ -1,7 +1,7 @@
 {
   "archived_games": 160,
-  "archived_player_rows_in_graded_games": 5250,
-  "brier_on_graded_rows": 0.13872,
+  "archived_player_rows_in_graded_games": 5288,
+  "brier_on_graded_rows": 0.13833,
   "games": [
     {
       "archived_players": 42,
@@ -39,6 +39,16 @@
       "forecast_generated_at_utc": "2026-12-27T18:00:53Z",
       "game": "SF @ KC",
       "graded_players": 23,
+      "scorers": 2,
+      "season": 2026,
+      "week": 16
+    },
+    {
+      "archived_players": 38,
+      "brier_scored_rows": 0.06843,
+      "forecast_generated_at_utc": "2026-12-29T01:07:49Z",
+      "game": "NYG @ DET",
+      "graded_players": 19,
       "scorers": 2,
       "season": 2026,
       "week": 16
@@ -792,24 +802,14 @@
       "scorers": 1,
       "season": 2026,
       "week": 11
-    },
-    {
-      "archived_players": 34,
-      "brier_scored_rows": 0.17834,
-      "forecast_generated_at_utc": "2026-11-22T19:31:55Z",
-      "game": "NYJ @ LAC",
-      "graded_players": 21,
-      "scorers": 4,
-      "season": 2026,
-      "week": 11
     }
   ],
-  "generated_at_utc": "2026-12-28T23:29:53Z",
-  "graded_games": 159,
-  "graded_player_rows": 3344,
+  "generated_at_utc": "2026-12-29T20:56:48Z",
+  "graded_games": 160,
+  "graded_player_rows": 3363,
   "important_limitation": "Graded subset requires same-week stat row and excludes flagged OUT players. This is NOT a complete active-roster evaluation; missing rows do NOT equal zero touchdowns.",
   "model": "phase7",
   "schema_version": 1,
-  "scoring_rate_on_graded_rows": 0.19258,
-  "ungraded_player_rows": 1906
+  "scoring_rate_on_graded_rows": 0.19209,
+  "ungraded_player_rows": 1925
 }
