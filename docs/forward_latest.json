@@ -1,8 +1,18 @@
 {
   "archived_games": 176,
-  "archived_player_rows_in_graded_games": 5288,
-  "brier_on_graded_rows": 0.13833,
+  "archived_player_rows_in_graded_games": 5325,
+  "brier_on_graded_rows": 0.1384,
   "games": [
+    {
+      "archived_players": 37,
+      "brier_scored_rows": 0.15076,
+      "forecast_generated_at_utc": "2026-12-31T19:47:45Z",
+      "game": "BAL @ CIN",
+      "graded_players": 20,
+      "scorers": 4,
+      "season": 2026,
+      "week": 17
+    },
     {
       "archived_players": 42,
       "brier_scored_rows": 0.12417,
@@ -792,24 +802,14 @@
       "scorers": 5,
       "season": 2026,
       "week": 11
-    },
-    {
-      "archived_players": 38,
-      "brier_scored_rows": 0.06114,
-      "forecast_generated_at_utc": "2026-11-21T19:09:49Z",
-      "game": "PIT @ PHI",
-      "graded_players": 19,
-      "scorers": 1,
-      "season": 2026,
-      "week": 11
     }
   ],
-  "generated_at_utc": "2026-12-31T19:48:16Z",
-  "graded_games": 160,
-  "graded_player_rows": 3363,
+  "generated_at_utc": "2027-01-01T20:59:26Z",
+  "graded_games": 161,
+  "graded_player_rows": 3383,
   "important_limitation": "Graded subset requires same-week stat row and excludes flagged OUT players. This is NOT a complete active-roster evaluation; missing rows do NOT equal zero touchdowns.",
   "model": "phase7",
   "schema_version": 1,
-  "scoring_rate_on_graded_rows": 0.19209,
-  "ungraded_player_rows": 1925
+  "scoring_rate_on_graded_rows": 0.19214,
+  "ungraded_player_rows": 1942
 }
